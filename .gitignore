@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Résultats générés à chaque exécution (recréés automatiquement)
+resultats/
+
+# Environnement virtuel et fichiers d'éditeur
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
